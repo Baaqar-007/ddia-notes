@@ -11,7 +11,7 @@ My chapter-by-chapter notes and implementation of concepts from
 
 | # | Chapter | Status |
 |---|---------|--------|
-| 1 | [Reliable, Scalable, and Maintainable Applications](./ch01_reliable_scalable_maintainable/) | ⬜ |
+| 1 | [Reliable, Scalable, and Maintainable Applications](./ch01_reliable_scalable_maintainable/) | ✅ |
 | 2 | [Data Models and Query Languages](./ch02_data_models_and_query_languages/) | ⬜ |
 | 3 | [Storage and Retrieval](./ch03_storage_and_retrieval/) | ⬜ |
 | 4 | [Encoding and Evolution](./ch04_encoding_and_evolution/) | ⬜ |
